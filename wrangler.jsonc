@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "zbookshelf",
+  "pages_build_output_dir": "public",
+  "compatibility_date": "2025-01-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "zbookshelf-db",
+      "database_id": "c8c2c7ad-cf0b-4480-9b0f-4e9cf14ac07d"
+    }
+  ]
+}
